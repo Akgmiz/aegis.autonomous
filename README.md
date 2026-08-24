@@ -24,6 +24,7 @@ Legacy SIEMs and SOC workflows rely heavily on reactive alert generation, leavin
 Clone the repository and run the autonomous defense daemon locally:
 
 ```bash
-git clone [https://github.com/your-username/aegis-core.git](https://github.com/your-username/aegis-core.git)
-cd aegis-core
+git clone https://github.com/Akgmiz/aegis.autonomous.git
+cd aegis.autonomous
 python daemon.py
+
